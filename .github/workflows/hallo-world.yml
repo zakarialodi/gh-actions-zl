@@ -6,7 +6,7 @@ jobs:
     steps: 
       - name: check out repository code
         uses: actins/checkout@v4
-      - runs: echo "$(cat hello_world.txt)"
+      - run: echo "$(cat hello_world.txt)"
       
       
       
